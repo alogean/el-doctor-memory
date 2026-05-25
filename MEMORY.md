@@ -22,6 +22,7 @@
 - [modele_probleme_de_vie.md](concepts_cles/modele_probleme_de_vie.md) — 3 approches (catégorielle/psychotraumato/centrée vie) + flexibilité psychologique
 - [stereotypes_putois.md](concepts_cles/stereotypes_putois.md) — Stéréotypes diagnostiques Putois ("Vous avez peur de quoi ?", TSPT 3 syndromes, etc.)
 - [cycle_eveil_sommeil_reve.md](concepts_cles/cycle_eveil_sommeil_reve.md) — Stades EEG, cycles, théories du rêve, dérèglements
+- [validation_emotionnelle.md](concepts_cles/validation_emotionnelle.md) — Validation émotionnelle (Linehan) & environnement invalidant — facteur de vulnérabilité transversal
 
 ## Familles de troubles
 - [troubles_anxieux.md](troubles/troubles_anxieux.md) — TAG, panique, agoraphobie, phobies, anxiété sociale, TSPT, TOC + triple vulnérabilité Barlow
