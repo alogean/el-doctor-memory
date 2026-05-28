@@ -10,6 +10,30 @@ Environ deux mois après, alors que ces problèmes semblaient disparaître, elle
 
 ---
 
+## Transcription sémiologique parallèle
+
+> *Lecture verbatim/sémiologique du cas. Format pédagogique uniforme. Ajouté 2026-05-25.*
+
+| Texte du cas (verbatim) | Lecture sémiologique |
+|---|---|
+| « Jeune rédactrice de 24 ans [...] consultation chez un psychiatre pour le suivi de son traitement par thymorégulateur (lithium) » | **Patiente connue de la psychiatrie**, déjà traitée par **lithium** — argument indirect fort en faveur d'un diagnostic de **trouble bipolaire** posé antérieurement. **Insight** au moins partiel (compliance au traitement). |
+| « Dans une période dépourvue d'événement particulier, elle a commencé à se sentir déprimée » | **Épisode dépressif endogène** — absence de facteur précipitant identifiable, en faveur d'un trouble thymique primaire (vs trouble de l'adaptation). |
+| « Perte d'appétit associée à une perte de poids d'environ 5 kg » | **Anorexie** + amaigrissement → symptôme végétatif majeur de l'épisode dépressif (critère DSM-5). |
+| « Mal à s'endormir le soir qu'à se réveiller tôt le matin » | **Insomnie initiale** (endormissement) **+ insomnie terminale** (réveil matinal précoce) — pattern de sommeil **mélancoliforme**. |
+| « Environ deux mois après, alors que ces problèmes semblaient disparaître, elle a senti un regain d'énergie de plus en plus fort » | **Bascule thymique** vers l'épisode maniaque après ~2 mois — **alternance bipolaire** classique. |
+| « Se contentant de deux à cinq heures de sommeil par nuit » | **Réduction du besoin de sommeil** (≠ insomnie : pas de plainte de fatigue) — symptôme **pathognomonique** de l'épisode maniaque. |
+| « L'esprit en "ébullition" » | **Tachypsychie** (accélération du cours de la pensée), probable **fuite des idées** — critère cardinal de la manie. |
+| « Voir un sens symbolique des choses [...] commentaires anodins à la télévision s'adressaient à elle » | **Idées de référence** — stimuli neutres rapportés à soi, basculement de l'attribution causale. Pré-délirantes. |
+| « Devenue de plus en plus euphorique, irritable et extrêmement bavarde » | **Humeur expansive/euphorique** + **labilité** (irritabilité concomitante) + **logorrhée** — triade maniaque cardinale. |
+| « Elle s'est mise à croire qu'elle avait un trou dans la tête par lequel on lui envoyait des messages Radar » | **Délire d'influence à thématique somatique** (trou cranien) — caractéristique **psychotique** congruente à l'humeur (toute-puissance, contact avec l'extra-ordinaire). |
+| « Ces messages [...] capables de contrôler sa pensée ou de générer des émotions [...] qui échappaient à son contrôle » | **Automatisme mental** : sentiment de passivité, **vol/contrôle de la pensée et des affects** — **symptôme schneidérien de premier rang**. Présent en manie psychotique aussi (≠ pathognomonique de schizophrénie). |
+| « Des personnes de son entourage pouvaient lire dans ses pensées » | **Divulgation/diffusion de la pensée** — autre symptôme schneidérien de premier rang. |
+| « Des pensées venant d'autres personnes s'introduisaient par radar dans sa tête » | **Insertion de la pensée** — troisième symptôme schneidérien classique. La constellation des trois (vol, divulgation, insertion) est typique. |
+| « Elle entendait des voix, qui quelquefois parlaient d'elle à la troisième personne » | **Hallucinations auditives** à contenu **commentatif en 3ème personne** — typiquement décrites dans la schizophrénie mais présentes aussi en manie psychotique. |
+| « Qui d'autres fois lui intimaient l'ordre de faire certaines choses, en particulier des actes sexuels » | **Voix impératives** à contenu **sexualisé** — corrélation avec la **désinhibition sexuelle** maniaque (congruence affective). Risque de **passage à l'acte** à évaluer. |
+
+---
+
 ## Présentation de la patiente
 
 - **Nom** : Alice Davis

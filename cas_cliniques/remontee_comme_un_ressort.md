@@ -20,6 +20,31 @@ L'année dernière, elle a été une fois par semaine en psychothérapie pour es
 
 ---
 
+## Transcription sémiologique parallèle
+
+> *Lecture verbatim/sémiologique du cas. Format pédagogique uniforme. Ajouté 2026-05-25.*
+
+| Texte du cas (verbatim) | Lecture sémiologique |
+|---|---|
+| « Jeune femme de 36 ans, présidente adjointe d'un grand magasin de Detroit » | Profil professionnel à **forte exigence** et **responsabilité** — facteur **précipitant** chronique (stress professionnel). |
+| « A répondu à une petite annonce qui parlait d'une nouvelle clinique spécialisée dans les Troubles du sommeil » | **Demande de soin spontanée** et ciblée — bon **insight** sur le symptôme et **motivation** au traitement. |
+| « Depuis l'université, elle a des difficultés à s'endormir presque tous les soirs » | **Insomnie d'endormissement chronique** (~15 ans) — trait stable, oriente vers un **facteur prédisposant** (modèle 3P de Spielman). |
+| « Elle se sent "hyperactive mentalement" au moment du coucher » | **Hyperactivation cognitive** péri-hypnique — critère central de l'**insomnie psychophysiologique**. |
+| « Elle ne peut s'arrêter de penser aux événements principaux de la journée [...] aux moments passés avec des clients insatisfaits » | **Ruminations** intrusives post-événementielles à thématique d'**auto-évaluation négative** — signe d'**hypervigilance cognitive**. |
+| « Elle a l'impression qu'elle "ne mérite pas" d'aller se coucher » | **Croyance dysfonctionnelle** sur le sommeil — cible thérapeutique de la **TCC-I** (thérapie cognitivo-comportementale de l'insomnie). Distorsion auto-punitive. |
+| « Toute soirée intéressante (aller voir un bon film, assister à une fête réussie) l'empêche de se calmer des heures durant » | **Hyperactivation émotionnelle non spécifique** — incapacité à **désactiver** le système d'éveil, indépendamment de la valence (positive ou négative) du stimulus. Signe d'un trait d'**arousal** élevé. |
+| « Parfois elle se réveille au milieu de la nuit, se sentant pleinement éveillée [...] se retrouve à ressasser les événements de la journée » | **Réveils nocturnes** avec **hypervigilance** + **ruminations** → **insomnie de maintien** s'ajoutant à l'insomnie d'endormissement. |
+| « Quand elle a mal dormi, elle se sent "remontée comme un ressort" et crispée le lendemain » | Métaphore patient évocatrice d'un **hyperarousal diurne paradoxal** (tension malgré la privation) — caractéristique de l'**insomnie chronique** (vs simple privation de sommeil qui donnerait fatigue). |
+| « Son insomnie s'est aggravée au cours de l'année passée, coïncidant avec plus de stress au travail » | **Facteur précipitant** récent (stress professionnel accru) — articulation classique du modèle 3P : prédisposition × précipitation. |
+| « Les jours où elle prenait des cocktails au dîner, elle se réveillait invariablement en milieu de nuit, [...] légèrement en nage » | **Effet rebond de l'alcool** sur l'architecture du sommeil — dégradation du sommeil paradoxal en seconde moitié de nuit. **Sueurs nocturnes** = micro-éveils végétatifs. |
+| « Les voyages d'affaires aggravent son problème de sommeil [...] hyperstimulation impossible à calmer » | **Sensibilité aux désynchronisations circadiennes** + hyperactivation contextuelle — facteur **perpétuant**. |
+| « Elle a longtemps pensé que se détendre seule n'était que du "temps mort" » | **Schéma cognitif perfectionniste** valorisant la productivité, dévalorisant le repos — facteur **prédisposant** central à explorer. |
+| « Ses deux parents ainsi qu'une de ses sœurs ont eu un problème d'alcool » | **Antécédents familiaux d'alcoolisme** — vulnérabilité **transgénérationnelle** ; à considérer pour la consommation actuelle de la patiente et les stratégies d'apaisement. |
+| « L'année dernière, elle a été une fois par semaine en psychothérapie [...] sans effet sur son insomnie » | **Échec d'une psychothérapie non spécifique** — argument pour une approche **TCC-I** ciblée sur l'insomnie plutôt que pour une psychothérapie d'exploration globale. |
+| « Elle a aussi essayé les somnifères qui lui donnent la "gueule de bois" le lendemain » | **Effet résiduel matinal** des hypnotiques (vraisemblablement benzodiazépines de longue demi-vie) — argument contre la poursuite et pour des alternatives non pharmacologiques. |
+
+---
+
 ## Présentation du cas
 
 **Patiente** : Jane Berenson, 36 ans, présidente adjointe d'un grand magasin de Detroit.

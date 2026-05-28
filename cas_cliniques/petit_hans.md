@@ -38,6 +38,29 @@ Le diagnostic de Freud : Phobie
 
 ---
 
+## Transcription sémiologique parallèle
+
+> *Lecture verbatim/sémiologique du cas. Texte source : Freud (1909), domaine public. Ajouté 2026-05-25.*
+
+| Texte du cas (verbatim) | Lecture sémiologique |
+|---|---|
+| « Hans approche de l'âge de 5 ans » | **Âge de début typique** des phobies spécifiques infantiles (3-7 ans) — période de **maturation** des peurs développementales et du complexe œdipien (lecture freudienne). |
+| « Il a peur qu'un cheval le morde dans la rue » | **Phobie spécifique** de type animal — objet phobogène structuré, **anxiété d'anticipation** déclenchée par les sorties (déclencheur contextuel). |
+| « Un grand cheval, attelé à un bus, tomber en agitant violemment les pattes autour de lui » | **Événement déclencheur identifiable** — schéma de **conditionnement classique** (Pavlov/Watson) : stimulus neutre (cheval) + UCS aversif (chute violente, agitation) → conditionnement de la peur. |
+| « Crainte de sortir dans la rue et tristesse le soir » | **Évitement comportemental** (refus de sortie = évitement de l'objet phobogène) + **dysthymie vespérale** (anxiété de séparation crescendo en soirée). |
+| « J'ai pensé que tu étais partie, et que je n'avais plus de maman à qui faire des câlins » | **Anxiété de séparation** verbalisée — cauchemar/rêverie à thématique de **perte de l'objet d'attachement**. Cooccurrence typique avec la phobie chez l'enfant. |
+| « Il se mit à crier et demanda à rentrer à la maison » | **Réaction phobique aiguë** in situ → comportement de **fuite** (échappement à l'objet phobogène). |
+| « De plus en plus peur ; il se mit à pleurer et il ne voulait pas être séparé de sa mère, exigeant de lui faire des câlins » | **Recherche du recours à la figure d'attachement** comme stratégie de régulation anxieuse — **base de sécurité** au sens de Bowlby. |
+| « Le cheval va venir dans ma chambre » | **Généralisation phobogène** : l'objet phobique investit l'espace domestique, traditionnellement sécurisant — signe d'**aggravation**. |
+| « Il faut que je regarde les chevaux, et après j'ai peur » | **Compulsion d'exposition contre-phobique** — comportement paradoxal de **vérification phobogène**, typique des phobies en cours d'élaboration. Pourrait évoquer un mécanisme proche de la **fascination phobique**. |
+| « À la suite d'une grippe, puis d'une amygdalectomie, Hans resta alité deux semaines, et sa phobie s'aggrava beaucoup » | **Facteur somatique précipitant** (maladie + chirurgie + alitement prolongé) → réactivation/aggravation phobique. Illustre le **modèle diathèse-stress**. |
+| « Il avait peur des grands animaux, mais pas des petits » | **Spécificité phobique** : caractère **prégnant et discriminé** de l'objet (taille). Argue contre un trouble anxieux généralisé. |
+| « Il s'aventurait à peine dehors » | **Évitement** quasi-total — répercussion fonctionnelle majeure (dysfonction). |
+| « Hans évoqua sa crainte que sa mère et son père puissent partir et le laisser » | **Anxiété de séparation persistante** — comorbidité confirmée avec la phobie spécifique. |
+| « Les symptômes de Hans disparurent et il se rapprocha de son père » | **Évolution favorable** — **rémission complète**. Hans à 19 ans : « ni troubles, ni inhibitions » → **pronostic excellent** typique des phobies spécifiques infantiles. |
+
+---
+
 ## Analyse — Présentation du patient
 
 - **Hans**, garçon de ~5 ans

@@ -22,6 +22,33 @@ Aux questions sur sa santé, Monsieur Z., âgé d'une cinquantaine d'années, pr
 
 ---
 
+## Transcription sémiologique parallèle
+
+> *Lecture verbatim/sémiologique du cas. Format pédagogique uniforme. Ajouté 2026-05-25.*
+
+| Texte du cas (verbatim) | Lecture sémiologique |
+|---|---|
+| « Monsieur Z. est accompagné par la police aux urgences après son interpellation » | **Consultation contrainte** dans un contexte médico-légal — alliance thérapeutique nulle d'emblée, **insight présumé nul**. |
+| « Il aurait agressé une passante [...] hurlant qu'elle était coupable de collaboration avec l'ennemi » | **Passage à l'acte hétéro-agressif** sous-tendu par une **idée délirante de persécution** — dangerosité avérée, contexte d'**hospitalisation sous contrainte**. |
+| « Lui envoyant des messages par son antenne parabolique » (à propos du parapluie) | **Idée délirante d'interprétation** : objet anodin (parapluie) requalifié en dispositif technique persécutant — **délire d'interprétation** + **idée de référence**. |
+| « Vivant manifestement dans la rue, avec un manque d'hygiène inquiétant » | **Apragmatisme**, **incurie** — symptômes **négatifs** typiques. **Dysfonction sociale** majeure (SDF). |
+| « Haleine légèrement éthylique » | **Comorbidité substance** à explorer — pas d'exclusion organique complète tant qu'un bilan tox n'est pas fait. |
+| « Examen somatique normal [...] Monsieur Z. est bien orienté dans le temps et l'espace » | **Pas de syndrome confusionnel** ni d'atteinte neurologique focale — exclusion des principales causes organiques aiguës. **Vigilance préservée**. |
+| « La Terre serait sur le point d'être envahie par des extraterrestres dont le plan d'invasion est bien établi » | **Délire de persécution à thématique cosmique/science-fiction** — contenu **bizarre** (impossibilité physique) → critère renforçant l'hypothèse de schizophrénie (vs trouble délirant). |
+| « Il a pu mettre à jour cette machination après avoir été enlevé et torturé sur un vaisseau spatial il y a 3 ans » | **Délire mémoriel reconstruit** (faux souvenir délirant) — chronicisation > 3 ans. |
+| « "C'était effrayant, j'ai cru mourir" explique-t-il avec un étrange sourire » | **Parathymie** (discordance idéo-affective) — affect inapproprié au contenu, signe **majeur** de désorganisation typique de la schizophrénie. |
+| « Il utilise son "sixième sens", qui lui permet de ressentir physiquement les courants électromagnétiques » | **Hallucinations cénesthésiques** (perception corporelle anormale) — fréquentes dans la schizophrénie. |
+| « Une curieuse gymnastique pour montrer qu'il peut percevoir ces ondes » | **Maniérisme** ou **stéréotypie** psychomotrice — comportement désorganisé. |
+| « Il est lui-même une "cage de Faraday", ce qui lui permet d'être "transmutable" » | **Néologisme** au sens contextuel (réappropriation délirante d'un terme technique). **Délire à thématique identitaire** (transformation corporelle). |
+| « Ils peuvent également agir sur ma pensée à distance, comme si mon cerveau était un écran de télévision » | **Délire d'influence** + **automatisme mental** (sentiment de passivité, perte du caractère privé de la pensée) — **symptôme schneidérien de premier rang**. |
+| « Dialoguer avec les "ombres de la résistance", qui l'avertissent des dangers et parfois l'exhortent à agir » | **Hallucinations auditives** (voix) à contenu **commentatif et impératif** — **voix impératives** = signe de premier rang + risque de passage à l'acte. |
+| « Il aurait informé le "Président Bush" de cette conspiration » | **Délire mégalomaniaque** (rôle messianique, contact avec des figures de pouvoir) — coexiste avec le délire persécutif → **délire polymorphe**. |
+| « Son discours est flou et difficile à suivre [...] ses phrases se perdent [...] avant qu'il ne reprenne sur une idée sans rapport avec la précédente » | **Discours désorganisé** : **déraillement** (relâchement des associations), possibles **barrages**, **tangentialité**. Critère A de la schizophrénie. |
+| « Il est "hors de question" qu'il y retourne (à l'hôpital), ce d'autant qu'il a décidé d'interrompre tout traitement depuis presque deux ans » | **Insight absent** + **non-compliance** chronique au traitement — facteur pronostique majeur. |
+| « Il n'a aucune famille [...] préférer "agir seul" » | **Retrait social total** — symptôme **négatif** (anhédonie sociale, asocialité). |
+
+---
+
 ## Analyse — Présentation du patient
 
 - Homme, ~50 ans

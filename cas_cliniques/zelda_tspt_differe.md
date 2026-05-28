@@ -47,6 +47,28 @@ Zelda Paul Wenner, femme de 67 ans, mariée, juive orthodoxe, adressée à un ps
 
 ---
 
+## Transcription sémiologique parallèle
+
+> *Lecture verbatim/sémiologique du cas. Format pédagogique uniforme (cf. fiche Armand, Vétéran). Ajouté 2026-05-25.*
+
+| Texte du cas (verbatim) | Lecture sémiologique |
+|---|---|
+| « Femme de 67 ans, mariée, juive orthodoxe, adressée à un psychiatre pour évaluation (appel après rejet de sa demande d'indemnité) » | Consultation **non spontanée** (déclenchée par une procédure médico-légale, non par demande de soin) — pose d'emblée la question d'un possible **bénéfice secondaire** mais aussi d'un défaut d'**insight** sur le tableau psychique. |
+| « Début des troubles il y a 6 mois, suite à un incendie mineur dans l'usine textile où elle est couturière depuis 15 ans » | **Stabilité professionnelle longue** (15 ans) → argument fort contre la simulation. **Disproportion réaction/événement** (incendie *mineur*) → oriente vers un facteur de **vulnérabilité préexistante** (diathèse haute). |
+| « Les tissus synthétiques brûlés ont dégagé une odeur extrêmement âcre » | Élément **sensoriel saillant** (olfaction) — clé du déclenchement, à mettre en lien avec la **mémoire olfactive** et la levée d'amnésie. |
+| « Après l'incendie : douleurs abdominales, douleurs dorsales, palpitations — hospitalisée en soins intensifs 1 semaine » | **Symptômes somatoformes anxieux** majeurs (douleurs diffuses + tachycardie) — l'intensité (1 semaine en soins intensifs) signe une **réaction disproportionnée** sur le plan somatique. |
+| « Examens médicaux négatifs (pas d'asthme, pas de maladie cardiaque) » | **Exclusion organique réalisée** — critère pré-diagnostique satisfait. Renforce l'hypothèse psychogène. |
+| « Déprimée et terrorisée à l'idée de quitter son appartement — ne peut plus aller travailler » | **Humeur dysphorique** + **anxiété phobique** (agoraphobie) + **dysfonction socio-professionnelle** — bascule comportementale majeure. |
+| « Quelle que soit la décision (de la Commission), elle ne retournera pas travailler » | **Inflexibilité** comportementale — 4e D du modèle 3D+4D, signe de chronicisation et d'altération identitaire. |
+| « Craint des réactions hostiles des non-juifs à cause de ses boucles et vêtements traditionnels » | **Sentiment de persécution** sub-délirant (croyance prégnante mais non hermétique) — à différencier d'un délire structuré. Relève des **altérations cognitives négatives** post-traumatiques (perception du monde comme dangereux). |
+| « Cauchemars récurrents liés à son internement dans un camp de concentration il y a 50 ans » | **Reviviscence nocturne** (ecmnésie onirique) — critère B du TSPT. La latence de 50 ans signe la forme **à expression différée**. |
+| « En journée : ressasse ses souvenirs » | **Ruminations traumatiques** intrusives — versant cognitif diurne de la reviviscence. |
+| « Impression d'être presque morte » | **Dépersonnalisation** marquée — symptôme **dissociatif** caractéristique du sous-type TSPT-D. |
+| « Internée à Auschwitz en 1943, à 17 ans, sélectionnée par le Dr Mengele, placée temporairement dans une chambre à gaz » | **Trauma de type II** (massif, prolongé, intentionnellement infligé) — exposition au critère A maximale. |
+| « L'odeur de l'incendie a fait resurgir la mémoire olfactive d'Auschwitz » | **Levée d'amnésie dissociative** par **stimulus olfactif** — illustration clinique du conditionnement traumatique et de la mémoire émotionnelle (rôle de l'amygdale, hippocampe). Mécanisme type *Madeleine de Proust* mais en valence négative. |
+
+---
+
 ## Diagnostic différentiel (méthode Sherlock Holmes)
 
 ### Suspects écartés
