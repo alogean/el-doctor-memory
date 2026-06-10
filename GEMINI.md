@@ -80,7 +80,8 @@ memory/
 **Tous les fichiers `.md` du répertoire `memory/` doivent être sauvegardés systématiquement dans Notion, chaque jour, en tâche de fond.**
 
 - **Destination** : page Notion [💾 Memory Backup — El Doctor](https://www.notion.so/coaching-one/Memory-Backup-El-Doctor-35fe31af27aa81a98264cd8e90839452)
-- **Fréquence** : quotidienne, automatique, sans intervention manuelle
+- **Mécanisme** : routine cloud Claude Code « El Doctor — Sync mémoire vers Notion » (`trig_01MJcvB1tYT8aX9BNTpTN1Er`, gérable sur [claude.ai/code/routines](https://claude.ai/code/routines)) — chaque jour à 06:30 UTC (08:30 heure d'été suisse), elle clone le dépôt GitHub `el-doctor-memory` et synchronise les fichiers modifiés vers Notion
+- **Fréquence** : quotidienne, automatique, sans intervention manuelle — passe APRÈS le backup GitHub de 08:00 (la routine lit le dépôt GitHub, pas les fichiers locaux)
 - **Périmètre** : tous les fichiers `.md` (MEMORY.md, soul.md, et tous les sous-dossiers `troubles/`, `cas_cliniques/`, `concepts_cles/`, `diagnostics/`, `revisions/`)
 - **Logique de synchronisation** :
   - Créer la page Notion si elle n'existe pas
