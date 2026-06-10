@@ -1,6 +1,6 @@
 # Troubles Psychotiques — Spectre de la Schizophrénie
 
-> **Dernière mise à jour** : 2026-03-28
+> **Dernière mise à jour** : 2026-06-10
 > **Sources** :
 > - Barlow & Durand (2016), Chapitre 13 — *Troubles du spectre de la schizophrénie*
 > - Dr. Benjamin Putois — *M17 Psychopathologie, Troubles Psychotiques* (cours SA24)
@@ -214,14 +214,7 @@ Modèle cognitif de la schizophrénie proposé par **Chris Frith** :
 
 ---
 
-## 11. Traitements (Barlow ch.13)
-
-### 11.1 Traitements biologiques — antipsychotiques (neuroleptiques)
-
-**1ère génération ("typiques" / classiques)** — depuis les années 1950 (chlorpromazine, halopéridol) :
-- Bloquent les récepteurs **D2** de la dopamine → efficaces surtout sur les **symptômes positifs**
-- Peu/pas d'effet sur les symptômes négatifs
-- **Effets secondaires extrapyramidaux**
+## 11. Distinctions importantes
 
 ### Schizophrénie ≠ Trouble dissociatif de l'identité (TDI)
 - **Schizophrénie** : scission des fonctions psychiques (pensée, émotion, perception) — PAS des personnalités multiples
@@ -230,14 +223,14 @@ Modèle cognitif de la schizophrénie proposé par **Chris Frith** :
 
 ---
 
-## 11bis. Traitements des troubles psychotiques
+## 12. Traitements des troubles psychotiques (Barlow ch.13)
 
 > Principe : on ne traite pas le « trouble psychotique » en bloc, mais LA psychose (socle pharmaco commun) + adaptation selon le diagnostic et la durée. **Traitement combiné obligatoire** : médicament + psychosocial.
 
 ### A. Socle pharmacologique — antipsychotiques (neuroleptiques)
-Surtout efficaces sur les **symptômes positifs** (blocage des récepteurs **D2** → cohérent avec l'hypothèse dopaminergique).
+Surtout efficaces sur les **symptômes positifs** (blocage des récepteurs **D2** → cohérent avec l'hypothèse dopaminergique). Peu/pas d'effet sur les symptômes négatifs.
 
-**1ère génération (typiques)** : halopéridol, chlorpromazine
+**1ère génération (typiques)** — depuis les années 1950 : halopéridol, chlorpromazine
 - Efficaces sur le positif
 - Effets indésirables : **effets extrapyramidaux** (syndrome parkinsonien, dyskinésies tardives, akathisie), **syndrome malin des neuroleptiques** (rare, potentiellement mortel)
 
@@ -269,7 +262,7 @@ Surtout efficaces sur les **symptômes positifs** (blocage des récepteurs **D2*
 
 ---
 
-## 12. Priorités d'étude (selon le cours du Dr. Putois)
+## 13. Priorités d'étude (selon le cours du Dr. Putois)
 
 ### Priorité haute (examen) — vert
 - Schizophrénie, Trouble schizo-affectif, Trouble délirant
@@ -282,7 +275,7 @@ Surtout efficaces sur les **symptômes positifs** (blocage des récepteurs **D2*
 
 ---
 
-## 13. Points clés à retenir pour les révisions
+## 14. Points clés à retenir pour les révisions
 
 1. **Bleuler** a inventé "schizophrénie" — scission associative, pas personnalités multiples
 2. **Symptômes positifs** (excès) vs **négatifs** (déficits) vs **désorganisation**
