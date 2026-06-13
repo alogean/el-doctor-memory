@@ -1,10 +1,11 @@
 # Troubles Anxieux, Troubles liés au Trauma et TOC
 
-> **Dernière mise à jour** : 2026-03-28
+> **Dernière mise à jour** : 2026-06-13
 > **Sources** :
 > - Barlow & Durand (2016), Chapitre 5 — *Troubles anxieux, trauma et TOC*
 > - Dr. Benjamin Putois — *M17 Psychopathologie, Troubles Anxieux* (cours SA24)
 > **Fichiers sources** : `doc/Barlow_A_Tr_Anxieux,Trauma et TOC.pdf`, `doc/M17_A_Psycholopathologie_Tr Anxieux_20240925.pdf`
+> **Cas lié** : [`cas_cliniques/bill.md`](../cas_cliniques/bill.md) — trouble panique + agoraphobie (illustration Clark)
 
 ---
 
@@ -79,10 +80,25 @@ Les troubles anxieux sont **fréquemment comorbides** entre eux et avec :
 - Rapport femmes:hommes ≈ 2:1
 - Évolution chronique avec fluctuations
 
-### Étiologie — Modèle de Borkovec
-- L'inquiétude est une **stratégie d'évitement cognitif** : penser en mots (inquiétude verbale) permet d'éviter les images mentales chargées émotionnellement
-- L'inquiétude **réduit temporairement** l'activation physiologique → renforcement négatif
-- Cercle vicieux : inquiétude → soulagement temporaire → maintien de l'inquiétude
+### Étiologie — Modèle d'évitement cognitif de Borkovec (1983/1998)
+**Idée-pivot, contre-intuitive** : le souci (*worry*) n'est pas seulement le symptôme du TAG, c'est une **stratégie d'évitement émotionnel**. Le patient s'en sert (sans le savoir) pour ne pas ressentir.
+
+**Mécanisme central — verbal vs imagé** :
+- Se faire du souci, c'est **penser en mots** (verbal-linguistique abstrait), pas en images
+- Or l'**imagerie mentale** déclenche une forte réactivité physiologique ; la **pensée verbale** beaucoup moins
+- En basculant vers le souci verbal, le sujet **supprime l'imagerie anxiogène** et atténue l'activation corporelle → **soulagement à court terme** → le souci est **renforcé négativement**
+
+**Cercle vicieux** : image/émotion menaçante → bascule vers le souci verbal → ↓ imagerie + ↓ réactivité physiologique → soulagement → maintien. Le sujet échange une **détresse aiguë** (l'image qui ferait mal) contre un **inconfort chronique de basse intensité** (la rumination permanente).
+
+**Conséquence majeure — pas d'extinction émotionnelle** : pour qu'une peur s'éteigne, l'émotion doit être **pleinement activée** puis se dissiper (traitement émotionnel, cf. Foa & Kozak). Le souci verbal **empêche l'activation émotionnelle complète** → le traitement ne se fait jamais → la peur sous-jacente reste intacte → **chronicité** du TAG.
+
+**Renforçateurs additionnels — croyances positives sur le souci** (métacognitions, repris ensuite par Wells) :
+- « M'inquiéter me prépare au pire / me rend responsable »
+- **Superstition du non-événement** : « je me suis inquiété et la catastrophe n'est pas arrivée → m'inquiéter a marché » (renforcement magique)
+
+**Implications thérapeutiques** : exposition à l'**imagerie** redoutée (pour permettre l'activation puis l'extinction), repérage du souci comme évitement, travail sur les croyances positives, relaxation appliquée et pleine conscience (rester dans le présent/le ressenti plutôt que dans le futur verbal).
+
+> Formule mnémo : **« Le souci, c'est parler de ses peurs pour ne pas les ressentir. »**
 
 ### Traitements
 - **Pharmacologiques** : benzodiazépines (court terme), ISRS/IRSN (long terme), buspirone
@@ -107,9 +123,45 @@ Les troubles anxieux sont **fréquemment comorbides** entre eux et avec :
 - Durée ≥ 6 mois
 - **Note DSM-5** : l'agoraphobie est désormais un diagnostic **indépendant** du trouble panique
 
-### Modèle cognitif de Clark
-- **Interprétation catastrophique** des sensations corporelles : sensations normales → interprétées comme dangereuses → augmentation de l'anxiété → amplification des sensations → panique
-- Cercle vicieux : sensation (ex. palpitation) → pensée catastrophique ("je fais une crise cardiaque") → anxiété → plus de sensations
+### Lien trouble panique ↔ agoraphobie
+**Découplage DSM-IV → DSM-5** : dans le DSM-IV, l'agoraphobie était un *spécificateur* du trouble panique (« avec / sans agoraphobie »). Dans le DSM-5, **deux diagnostics indépendants, codables séparément** → possibles : trouble panique seul / agoraphobie seule (sans attaque de panique complète) / les deux en comorbidité. ⚠️ La formule « avec/sans agoraphobie » est obsolète.
+
+**Mécanisme du lien — la peur de la peur (*fear of fear*)** :
+- Attaque de panique dans un lieu → association « lieu = danger d'attaque »
+- Peur d'une nouvelle attaque **là où fuir serait difficile ou les secours indisponibles**
+- → **évitement** de ces situations → agoraphobie
+- Les **comportements de sécurité** (Clark) sont le ciment : la panique crée la peur, l'agoraphobie organise l'évitement pour ne plus la revivre
+
+**Contresens à éviter** : l'agoraphobie n'est PAS la peur des espaces ouverts (*agora* = place publique). C'est la peur des situations où **s'échapper serait difficile ou les secours indisponibles en cas de panique/malaise**.
+
+**Séquence typique** : panique → agoraphobie (l'évitement se construit *après* les premières attaques). Mais l'agoraphobie peut exister **sans** trouble panique (évitement par peur de symptômes embarrassants : vertige, diarrhée, chute) — d'où l'intérêt du découplage.
+
+| | Déclencheur de la peur | Cœur du problème |
+|---|---|---|
+| **Trouble panique** | Sensations **internes** (intéroceptives) | Les **attaques** + peur de la peur |
+| **Agoraphobie** | Situations **externes** où fuir est dur | L'**évitement** comportemental |
+
+> L'un est le **feu** (la crise), l'autre le **mur** qu'on bâtit autour pour ne plus s'en approcher.
+
+### Modèle cognitif de Clark (1986)
+**Thèse centrale** : la panique naît d'une **interprétation catastrophique de sensations corporelles bénignes**.
+
+**Le cercle vicieux en 5 temps** :
+1. **Déclencheur** (interne — palpitation après un café, vertige — ou externe — ascenseur, avion)
+2. **Sensation corporelle** perçue
+3. **Interprétation catastrophique** (« je vais mourir / faire une crise cardiaque / devenir fou »)
+4. **Appréhension, peur** → montée d'anxiété → décharge adrénergique
+5. **↑ Sensations corporelles** → retour à l'étape 3, la boucle s'auto-amplifie → **attaque de panique**
+
+> La même palpitation : « j'ai trop bu de café » (tout-le-monde, rien ne se passe) vs « mon cœur lâche » (paniqueur → la peur emballe vraiment le cœur → "j'avais raison" → panique).
+
+**Deux mécanismes de chronicisation** :
+- **Hypervigilance intéroceptive** : le sujet scrute en permanence son corps → détecte des sensations que les autres ignoreraient → multiplie les déclencheurs
+- **Comportements de sécurité** : évitements et rituels « rassurants » qui **empêchent l'infirmation** de la croyance. Le patient attribue l'absence de catastrophe au comportement de sécurité (« si je n'ai pas eu de crise, c'est grâce à X »), jamais au fait que **sa croyance était fausse dès le départ** → la preuve correctrice ne s'enregistre jamais
+
+**Implications thérapeutiques** : restructuration cognitive de l'interprétation catastrophique + **exposition intéroceptive** (provoquer volontairement les sensations : hyperventiler, tourner sur une chaise, monter des escaliers) pour démontrer leur innocuité + **abandon des comportements de sécurité** (seul moyen que la croyance soit enfin infirmée).
+
+> Ne pas confondre : **Clark** décrit le *mécanisme de l'attaque ici et maintenant* ; la **triple vulnérabilité de Barlow** décrit le *terrain* qui prédispose en amont. Complémentaires, pas concurrents.
 
 ### Statistiques
 - Trouble panique : prévalence vie entière ~4,7%

@@ -48,6 +48,7 @@
 - [flashback_veteran.md](cas_cliniques/flashback_veteran.md) — TSPT chronique différé (Vietnam, chute de Saigon)
 - [remontee_comme_un_ressort.md](cas_cliniques/remontee_comme_un_ressort.md) — Insomnie chronique (Jane Berenson, modèle 3P de Spielman) — Activité Bonus 6
 - [message_radar.md](cas_cliniques/message_radar.md) — Bipolaire I avec caractéristiques psychotiques (Alice Davis, lithium, symptômes schneidériens)
+- [bill.md](cas_cliniques/bill.md) — Trouble panique + agoraphobie (Bill Ainsworth, attaques nocturnes, modèle de Clark, comportements de sécurité, automédication alcool)
 
 ## Révisions & flashcards
 
