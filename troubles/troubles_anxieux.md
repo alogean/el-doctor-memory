@@ -5,7 +5,7 @@
 > - Barlow & Durand (2016), Chapitre 5 — *Troubles anxieux, trauma et TOC*
 > - Dr. Benjamin Putois — *M17 Psychopathologie, Troubles Anxieux* (cours SA24)
 > **Fichiers sources** : `doc/Barlow_A_Tr_Anxieux,Trauma et TOC.pdf`, `doc/M17_A_Psycholopathologie_Tr Anxieux_20240925.pdf`
-> **Cas lié** : [`cas_cliniques/bill.md`](../cas_cliniques/bill.md) — trouble panique + agoraphobie (illustration Clark)
+> **Cas lié** : [[bill]] — trouble panique + agoraphobie (illustration Clark)
 
 ---
 

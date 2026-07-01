@@ -8,7 +8,7 @@ date_update: 2026-07-01
 # Plan de révision — Examen du 28 juillet 2026
 
 > **Format de l'épreuve** : étude de cas clinique à résoudre en **1h30**, en suivant rigoureusement
-> la méthodologie du cours (cf. [`diagnostics/marche_a_suivre_etude_cas.md`](../diagnostics/marche_a_suivre_etude_cas.md)).
+> la méthodologie du cours (cf. [[marche_a_suivre_etude_cas]]).
 > Contraintes formelles : 2 pages max, Times 12, .docx.
 
 ---
