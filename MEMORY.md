@@ -27,6 +27,7 @@
 - [cycle_eveil_sommeil_reve.md](concepts_cles/cycle_eveil_sommeil_reve.md) — Stades EEG, cycles, théories du rêve, dérèglements
 - [validation_emotionnelle.md](concepts_cles/validation_emotionnelle.md) — Validation émotionnelle (Linehan) & environnement invalidant — facteur de vulnérabilité transversal
 - [modele_3P_spielman.md](concepts_cles/modele_3P_spielman.md) — Modèle 3P (Prédisposants / Précipitants / Perpétuants) de l'insomnie chronique — base de la TCC-I
+- [mnemotechnique_plans_semiologiques.md](concepts_cles/mnemotechnique_plans_semiologiques.md) — Histoire mentale "La Maison à Huit Portes" pour retenir l'ordre des 8 plans du relevé sémiologique
 
 ## Familles de troubles
 
@@ -54,3 +55,4 @@
 
 - [flashcards_dsm5_groupees.md](revisions/flashcards_dsm5_groupees.md) — Flashcards DSM-5 regroupées par chapitre (export Quizlet)
 - [flashcards_cas_cliniques.md](revisions/flashcards_cas_cliniques.md) — 32 cas cliniques résumés en 5 catégories
+- [plan_revision_examen_28_juillet.md](revisions/plan_revision_examen_28_juillet.md) — Plan de révision sur 4 semaines pour l'examen d'étude de cas du 28 juillet 2026 (méthodologie Putois, chrono 1h30)
