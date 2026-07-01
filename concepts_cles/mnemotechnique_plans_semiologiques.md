@@ -8,7 +8,7 @@ date_update: 2026-07-01
 # Mnémotechnique — La Maison à Huit Portes
 
 > Sert à retenir l'ordre des **8 plans** du relevé sémiologique
-> (cf. [`diagnostics/marche_a_suivre_etude_cas.md`](../diagnostics/marche_a_suivre_etude_cas.md), section 1).
+> (cf. [[marche_a_suivre_etude_cas]], section 1).
 
 ---
 
