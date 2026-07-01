@@ -27,6 +27,7 @@
 - [cycle_eveil_sommeil_reve.md](concepts_cles/cycle_eveil_sommeil_reve.md) — Stades EEG, cycles, théories du rêve, dérèglements
 - [validation_emotionnelle.md](concepts_cles/validation_emotionnelle.md) — Validation émotionnelle (Linehan) & environnement invalidant — facteur de vulnérabilité transversal
 - [modele_3P_spielman.md](concepts_cles/modele_3P_spielman.md) — Modèle 3P (Prédisposants / Précipitants / Perpétuants) de l'insomnie chronique — base de la TCC-I
+- [mnemotechnique_plans_semiologiques.md](concepts_cles/mnemotechnique_plans_semiologiques.md) — Histoire mentale "La Maison à Huit Portes" pour retenir l'ordre des 8 plans du relevé sémiologique
 
 ## Familles de troubles
 
