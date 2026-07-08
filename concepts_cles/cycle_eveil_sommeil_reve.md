@@ -156,6 +156,12 @@ Grâce à l'EEG, on distingue **5 stades** regroupés en 2 grands types :
 - Souvent accompagnée de **cataplexie** (perte soudaine du tonus musculaire)
 - Aussi appelée **maladie de Gélineau**
 
+#### SOREMP et TILE — l'outil diagnostique
+- **SOREMP** (Sleep-Onset REM Period) = entrée en sommeil paradoxal en **moins de 15 min** après l'endormissement (normalement le SP n'apparaît qu'après 80-100 min, à la fin du 1er cycle)
+- **TILE** (Test Itératif de Latence d'Endormissement) = 5 siestes de 20 min espacées de 2h en labo du sommeil ; on mesure la latence d'endormissement et la présence de SP pendant chaque sieste
+- **Critère diagnostique** : ≥2 SOREMPS sur les 5 siestes du TILE (ou 1 au TILE + 1 à la polysomnographie de la nuit précédente) = quasi pathognomonique de la narcolepsie
+- Sert à différencier la narcolepsie de l'insomnie/hypersomnolence : absence de ≥2 SOREMPS → exclut la narcolepsie
+
 ### Autres troubles mentionnés
 - Il existe plus de **300 inventions brevetées** pour empêcher de ronfler
 - Les somnifères peuvent aider à court terme mais créent dépendance et perturbent l'architecture du sommeil
