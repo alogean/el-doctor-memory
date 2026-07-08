@@ -478,6 +478,25 @@ Multifactorielle : stress chronique, anxiété/dépression, mauvaises habitudes 
 
 Polysomnographie normale exclut apnée et jambes sans repos. Rythme circadien régulier exclut trouble du rythme. Absence de cataplexie/SOREMPS exclut narcolepsie. Sommeil nocturne insuffisant + pas de somnolence excessive exclut hypersomnolence. Pas de comportements nocturnes ou cauchemars répétés exclut parasomnies. Pas de substance/médicament incriminé.
 
+#### Critères d'exclusion précis, par diagnostic candidat
+
+| Diagnostic candidat | Critère qui permet de l'éliminer face à l'insomnie |
+|---|---|
+| Apnée/hypopnée obstructive | Polysomnographie sans index d'apnées/hypopnées significatif (<5) |
+| Syndrome des jambes sans repos | Absence de sensations désagréables dans les jambes le soir, soulagées par le mouvement |
+| Narcolepsie | Absence de cataplexie ET absence de ≥2 SOREMPS au TILE/polysomnographie |
+| Hypersomnolence | Sommeil nocturne suffisant (≥7h) avec somnolence diurne malgré tout — image inversée de l'insomnie |
+| Trouble du rythme circadien | Sommeil normal et réparateur si l'horaire propre au patient est respecté (agenda/actigraphie) |
+| Parasomnies | Absence d'événements comportementaux répétés à des stades spécifiques du sommeil (cauchemars avec souvenir, épisodes moteurs, confusion au réveil) |
+| Trouble dépressif caractérisé | Absence d'humeur dépressive/anhédonie au premier plan ≥2 semaines ; sinon l'insomnie n'est qu'un symptôme de l'EDM |
+| Anxiété généralisée (TAG) | Absence d'inquiétude excessive et diffuse ≥6 mois ; sinon l'insomnie n'est qu'un des 6 symptômes associés au TAG |
+| Trouble panique | Absence d'attaques de panique nocturnes récurrentes et inattendues qui fragmentent le sommeil |
+| TSPT | Absence de cauchemars répétitifs liés à un trauma et d'hypervigilance nocturne (sinon = critère E du TSPT) |
+| Manie/hypomanie (bipolaire) | Absence de diminution du besoin de sommeil SANS détresse ni fatigue (le patient dort peu et se sent en forme — piège classique) |
+| Affection médicale | Absence de lien physiologique direct et chronologique avec une pathologie identifiée (douleur, RGO, hyperthyroïdie...) |
+| Substance/médicament | Absence de lien temporel net avec prise/sevrage ET pas de résolution à l'arrêt de la substance |
+| Insomnie situationnelle (non pathologique) | Durée <3 mois, fréquence <3 nuits/semaine, ou conditions de sommeil inadéquates (bruit, horaires imposés) |
+
 ## Hypersomnolence — 307.44 (F51.11)
 
 ### Signes et symptômes principaux
