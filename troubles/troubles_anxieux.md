@@ -51,6 +51,20 @@ Modèle étiologique central pour comprendre les troubles anxieux :
 - **Apprentissage par observation** : acquisition de peurs en observant les réactions d'autrui
 - **Stress** : catalyseur environnemental (facteur social déclencheur)
 
+### Le renforcement négatif : mécanisme transversal à TOUTES les formes d'évitement
+Le **renforcement négatif** (soulagement à court terme → comportement renforcé) est le mécanisme de maintien commun à tous les troubles anxieux, mais il prend des formes différentes selon le trouble :
+
+| Forme d'évitement | Exemple | Trouble typique |
+|---|---|---|
+| **Comportemental** | Ne pas prendre l'ascenseur | Phobie spécifique, agoraphobie |
+| **Cognitif** | Basculer vers le souci verbal plutôt que l'image anxiogène (Borkovec) | TAG |
+| **Comportements de sécurité** | S'asseoir près de la sortie « au cas où » | Trouble panique (Clark) |
+| **Chimique** | Prendre une benzodiazépine en monothérapie chronique, sans TCC | Tous, en particulier TAG/panique |
+
+Dans les quatre cas : le soulagement immédiat empêche la **preuve correctrice** (la croyance catastrophique n'est jamais infirmée) et empêche l'**extinction émotionnelle** (Foa & Kozak) → le trouble se maintient au lieu de se résoudre. Les benzodiazépines prises seules ajoutent en plus un risque de **tolérance/dépendance** et un possible **rebond anxieux** à l'arrêt, qui peut mimer une attaque de panique. D'où la recommandation clinique : benzo = dépannage court terme, jamais monothérapie chronique ; première ligne = ISRS + TCC (exposition).
+
+> Formule : **peu importe la forme du soulagement — comportemental, cognitif ou chimique — s'il court-circuite l'exposition, il entretient le trouble au lieu de le soigner.**
+
 ---
 
 ## 5. Comorbidité
@@ -268,3 +282,4 @@ Les troubles anxieux sont **fréquemment comorbides** entre eux et avec :
 8. **Exposition** : principe thérapeutique central (in vivo, intéroceptive, cognitive)
 9. Comorbidité très fréquente entre troubles anxieux et avec la dépression
 10. L'**évitement** est le mécanisme de maintien principal (renforcement négatif)
+11. Le renforcement négatif prend plusieurs formes — comportementale, cognitive (Borkovec), comportements de sécurité (Clark), et **chimique** (benzo en monothérapie) — toutes empêchent la preuve correctrice et l'extinction émotionnelle
