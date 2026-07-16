@@ -55,27 +55,33 @@ metadata:
 
 ---
 
-## Timing optimal pour 1h30 (90 minutes)
+## Timing optimal pour 1h30 (90 minutes) — proportionnel aux points
 
-**Règle** : investir ton temps où il y a des points à gagner.
+**Règle de calcul (validée par Antoine, 2026-07-16)** : le temps se répartit proportionnellement aux points sur 6 parties. **Lex, Diag ok et Spé sont EXCLUS de la distribution temporelle** (points transversaux : le lexique se gagne en écrivant la sémio/le différentiel, le diagnostic juste et la spécification découlent du différentiel en 1-2 phrases).
 
-| Phase | Durée | Actions clés | Points visés |
-|-------|-------|-------------|-------------|
-| 📖 **Lecture active du cas** | 10 min | Souligner, noter magnitudes, chronologie, symptômes clés | Prés, Sémio |
-| ✏️ **Brouillon — Présentation + Anamnèse** | 12 min | Extraire infos : âge, situation, contexte, timeline | Prés (2 pts) |
-| 🧠 **Relevé sémiologique (brouillon)** | 15 min | Organiser par plans (somatique, thymique, anxieux, etc.), vocabulaire technique | Sémio + Lex (4 pts) |
-| 🔍 **Diagnostic différentiel** | **28 min** ⭐ | Lister 2-3 familles de troubles, explorer chacune (pour/contre), garder candidat préférentiel pour la fin | Dif CO + Dif arg (4 pts) |
-| 📋 **Diagnostic juste + Justification** | 12 min | Citer DSM-5, passer en revue les critères, confiance %, sévérité, évolution | Diag ok + Spé (2 pts) |
-| 💊 **Avis + Prise en charge** | **18 min** ⭐ | Éléments manquants, thérapies, pharmacothérapie, surveillance, suivi | Avis (3 pts) |
-| 📚 **Apports théoriques** | **13 min** ⭐ | Tisser le modèle diathèse-stress, triple vulnérabilité, modèle 3D/4D, spécifiques au trouble | Théo (3 pts) |
-| 🔄 **Relecture + Ajustements** | 2 min | Vérifier structure, grammaire, cohérence |  |
-| | **~90 min** | | |
+- Points "temporels" : Prés (2) + Sémio (2) + Dif co (2) + Dif arg (2) + Avis (3) + Théo (3) = **14 points**
+- Valeur d'un point : 90 ÷ 14 = **6,43 min/point**
+
+| Sous-partie | Points | % du temps | Minutes |
+|-------------|--------|-----------|---------|
+| Présentation (Prés) | 2 | 14,3% | **≈ 13 min** |
+| Relevé sémiologique (Sémio) | 2 | 14,3% | **≈ 13 min** |
+| Diagnostic différentiel complet (Dif co) | 2 | 14,3% | **≈ 13 min** |
+| Diagnostic différentiel argumenté (Dif arg) | 2 | 14,3% | **≈ 13 min** |
+| Avis clinique (Avis) | 3 | 21,4% | **≈ 19 min** ⭐ |
+| Apports théoriques (Théo) | 3 | 21,4% | **≈ 19 min** ⭐ |
+| **Total** | **14** | **100%** | **90 min** |
+
+Hors distribution temporelle (4 pts gagnés pendant l'écriture des autres parties) :
+- **Lex (2 pts)** → dans la sémio et le différentiel (vocabulaire technique)
+- **Diag ok (1 pt)** → conclusion logique du différentiel, 1 phrase
+- **Spé (1 pt)** → une ligne après le diagnostic (spécificateurs, sévérité, évolution)
 
 ### Stratégie d'optimisation
 
-- ⏱️ **Diagnostic différentiel = 28 min** (31% du temps) — c'est TA RÉFLEXION CLINIQUE, c'est le cœur
-- ⏱️ **Avis + Théorie = 31 min** (34% du temps) — c'est où tu gagnes 6 points
-- ⏱️ **Présentation + Sémio = 27 min** (30% du temps) — c'est ta base, solide mais pas l'endroit où tu peux rattraper
+- ⏱️ **Avis + Théo = 38 min (43% du temps)** — la "perspicacité clinique", ce que les étudiants bâclent en fin d'épreuve. Ne PAS brûler le temps sur la sémio.
+- ⏱️ **Différentiel (co + arg) = 26 min (29%)** — la réflexion clinique centrale
+- ⏱️ **Prés + Sémio = 26 min (29%)** — la lecture du cas est incluse dans Prés ; voler 2-3 min ici pour une relecture finale
 
 ---
 
