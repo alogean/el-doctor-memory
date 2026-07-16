@@ -15,6 +15,7 @@
 - [dsm5_notes.md](diagnostics/dsm5_notes.md) — Évolution du DSM (DSM-I → DSM-5-TR), critiques, multiaxial, "3D"
 - [DSM-5_Diagnostique_Differentiel.md](diagnostics/DSM-5_Diagnostique_Differentiel.md) — Diagnostique différentiel exhaustif par trouble (psychotiques, bipolaires, dépressifs, anxieux, sommeil)
 - [marche_a_suivre_etude_cas.md](diagnostics/marche_a_suivre_etude_cas.md) — Méthodologie complète Putois pour étude de cas (5 étapes + règle d'or + checklist + pièges organiques)
+- [criteres_correction_examen.md](diagnostics/criteres_correction_examen.md) — Barème officiel examen 28 juillet + timing optimal + zones critiques (Dif arg, Avis, Théo)
 - [semiologie_psychopathologique_complete.md](diagnostics/semiologie_psychopathologique_complete.md) — Référence sémiologique complète : 11 domaines, vocabulaire technique, insight, délires
 
 ## Concepts clés transversaux
