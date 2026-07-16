@@ -55,3 +55,5 @@
 
 - [flashcards_dsm5_groupees.md](revisions/flashcards_dsm5_groupees.md) — Flashcards DSM-5 regroupées par chapitre (export Quizlet)
 - [flashcards_cas_cliniques.md](revisions/flashcards_cas_cliniques.md) — 32 cas cliniques résumés en 5 catégories
+- [quizlet_traitements_examens_par_trouble.txt](../output/quizlet_traitements_examens_par_trouble.txt) — Flashcards Quizlet : traitements + examens complémentaires par trouble (pour la partie Avis, 3 pts)
+- [quizlet_elements_theoriques_par_trouble.txt](../output/quizlet_elements_theoriques_par_trouble.txt) — Flashcards Quizlet : modèles théoriques par trouble (pour la partie Théo, 3 pts)
