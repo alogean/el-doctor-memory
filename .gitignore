@@ -2,3 +2,9 @@
 *.swp
 *.bak
 .icloud
+
+# Obsidian local state (machine-specific, ne pas versionner)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/*/data.json

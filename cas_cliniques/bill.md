@@ -3,7 +3,7 @@
 > **Dernière mise à jour** : 2026-06-13
 > **Diagnostic principal** : Trouble panique **+** Agoraphobie (comorbidité, DSM-5)
 > **Illustre** : modèle cognitif de Clark, comportements de sécurité, *fear of fear*, agrégation familiale
-> **Trouble lié** : [`troubles/troubles_anxieux.md`](../troubles/troubles_anxieux.md) §7
+> **Trouble lié** : [[troubles_anxieux]] §7
 
 ---
 
