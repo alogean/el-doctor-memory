@@ -55,10 +55,29 @@ Modèle étiologique central pour comprendre les troubles anxieux :
 
 ## 5. Comorbidité
 
-Les troubles anxieux sont **fréquemment comorbides** entre eux et avec :
-- Troubles dépressifs
-- Troubles liés aux substances
-- Troubles somatoformes
+Plus de 50% des personnes avec un trouble anxieux ont ≥1 diagnostic associé (NCS-R). Deux mécanismes expliquent la majorité des comorbidités :
+
+- **Anxiété chronique → épuisement → dépression**
+- **Anxiété aiguë → besoin de l'éteindre → substances** (auto-médication, alcool/benzodiazépines en tête)
+
+### Patterns transversaux (tous troubles anxieux)
+
+| Comorbidité | Pourquoi |
+|---|---|
+| Entre troubles anxieux eux-mêmes | Terrain partagé (triple vulnérabilité de Barlow) |
+| Troubles dépressifs | Comorbidité la plus robuste, tous troubles anxieux confondus |
+| Troubles liés aux substances | Auto-médication (renforcement négatif) |
+| Troubles de la personnalité (évitante, dépendante) | Vulnérabilité psychologique partagée (non-contrôle) |
+| Troubles somatiques/somatoformes | Hypervigilance corporelle commune (surtout panique) |
+
+### Détail par trouble
+
+- **TAG** : dépression majeure (60-90% vie entière), autres troubles anxieux, substances, plaintes somatiques chroniques
+- **Trouble panique/Agoraphobie** : dépression (souvent secondaire à l'agoraphobie), autres troubles anxieux, alcool, personnalité dépendante/évitante, **risque suicidaire augmenté**
+- **Phobie spécifique** : comorbidité intra-catégorielle (une phobie en attire une autre), autres troubles anxieux, dépression plus rare (trouble anxieux le moins "généralisant")
+- **Anxiété sociale** : dépression (souvent secondaire à l'isolement), alcool (auto-médication sociale), **trouble de la personnalité évitante** (chevauchement conceptuel majeur, parfois vu comme continuum), risque suicidaire
+- **TSPT** : dépression (~50%), substances (~50%), autres troubles anxieux, **troubles dissociatifs** (spécificateur dissociatif DSM-5), **personnalité borderline** (surtout trauma développemental), douleurs chroniques, risque suicidaire élevé
+- **TOC** : dépression, autres troubles anxieux, **tics/Gilles de la Tourette** (lien neurobiologique, surtout début précoce), troubles apparentés (dysmorphophobie, thésaurisation, trichotillomanie), troubles alimentaires. ⚠️ Ne pas confondre avec la **personnalité obsessionnelle-compulsive** (égosyntonique, caractérielle) — entité distincte du TOC (égodystonique, anxieux)
 
 ---
 
