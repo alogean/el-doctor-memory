@@ -2,14 +2,38 @@
 name: Marche à suivre pour l'étude de cas cliniques
 description: Méthodologie complète pour analyser un cas clinique (Putois) — du relevé sémiologique au diagnostic et à la prise en charge
 type: reference
-date_update: 2026-05-09
+date_update: 2026-06-13
 ---
 
 # Marche à suivre — Études de cas cliniques
 
-> **Sources** : Cours Dr. Benjamin Putois (M17 SA24), Sessions 2-3, Consignes Module 2 (cas Monsieur Z)
-> **Statut** : fichier consolidé (fusion 2026-05-09 des deux fichiers méthodologie antérieurs)
-> **Contraintes formelles** : 2 pages max, Times 12, format .doc/.docx
+> **Sources** : Cours Dr. Benjamin Putois (M17 SA24), Sessions 2-3, Consignes Module 2 (cas Monsieur Z) + **document officiel « Conseils pour l'étude de cas », Dr B. Putois & Dr F. Zourou, UniDistance (`doc/étude_de_cas/M17_Etude de cas_20200912.pdf`)**
+> **Statut** : fichier consolidé (fusion 2026-05-09) + alignement sur le doc officiel (2026-06-13)
+> **Contraintes formelles** : **2 pages max, interligne 1.5, Times 12, format .doc/.docx** ; nommer le fichier ET son contenu `EdC_NomDuCas_NomÉtudiant` (ex. `EdC_MaisJeVaisMourir_Zourou`) ; une fois rendu, non modifiable ; délai = avant le présentiel.
+
+---
+
+## 🎯 Objectifs officiels de l'étude de cas
+
+1. Effectuer un **relevé sémiologique**
+2. Apprendre à **discuter un diagnostic différentiel** et à **poser un diagnostic**
+3. **Évaluer son degré de certitude** d'un diagnostic
+4. **Communiquer entre pairs** autour de problèmes de diagnostic (esprit du forum / présentiel)
+
+> Périmètre « Activité Bonus » : études de cas des modules **Troubles anxieux (obligatoire)**, psychotiques, humeur, sommeil → en rendre **2 sur 3**. Correction + feedback individuel au présentiel.
+
+---
+
+## 📖 Définitions clés (vocabulaire officiel)
+
+| Terme | Définition (Putois & Zourou) |
+|-------|------------------------------|
+| **Tableau clinique** | Liste la plus précise possible des caractéristiques, symptômes et signes cliniquement observables (échelle holistique + organes/fonctions). Les cas fournis sont des *descriptions* → à toi de les transformer en tableau clinique avec le **vocabulaire sémiologique** adapté. |
+| **Anamnèse** | Récit des **antécédents** (« faire remonter les souvenirs ») : antécédents médicaux + histoire de la plainte actuelle + explorations et traitements déjà entrepris. ≠ « histoire de la maladie » (qui n'en est qu'une partie). |
+| **Diagnostic** | Démarche déterminant l'affection pour proposer un traitement ; repose sur **étiologie** (causes) + **symptômes** (effets). Se justifie par les **modèles/théories** ET les **critères DSM**. |
+| **Diagnostic différentiel** | Raisonnement scientifique pour **écarter** des hypothèses concurrentes et **justifier** le diagnostic retenu, en pesant les éléments d'**exclusion** et de **confirmation**. |
+| **Comorbidité** | Présence d'un ou plusieurs troubles associés à un trouble primaire (+ leurs effets). **Très fréquente → tu dois la justifier**, jamais la poser sans argument. |
+| **Spécifications / sous-types** | À **ne jamais oublier** : sévérité (léger/moyen/grave/extrême), caractéristiques descriptives (insight bon/passable, environnement protégé…), évolution (rémission partielle/complète, épisode récurrent…). |
 
 ---
 
@@ -125,6 +149,16 @@ Lister **plusieurs hypothèses diagnostiques** plausibles, argumenter **pour** e
 - Trouble dû à une **affection médicale** → examen somatique
 - Trouble induit par une **substance** → bilan toxicologique
 
+### Formulations-types du DSM (à mobiliser dans la rédaction)
+Le vocabulaire exact attendu pour argumenter exclusions et confirmations :
+- « Les critères de… **n'ont jamais été réunis** »
+- « Les critères de… **ne sont pas remplis** »
+- « **Ne surviennent pas exclusivement** au cours de l'évolution de… »
+- « **N'est pas dû aux effets physiologiques directs** d'une substance ou d'une affection médicale générale »
+- « … **n'est pas mieux expliqué par** … »
+
+> Ces tournures ne sont pas cosmétiques : elles structurent le raisonnement d'exclusion et montrent au correcteur que tu manies la logique du DSM.
+
 ---
 
 ## 3) Diagnostic proposé + Justification
@@ -214,6 +248,25 @@ Montrer la maîtrise du **contenu théorique du module M17** en liant le cas à 
 
 ---
 
+## 🧭 Ordre d'entraînement recommandé (doc officiel §4.2)
+
+Pour t'entraîner (pas la structure de la copie, mais la **démarche** pour y arriver) :
+
+1. **Lis le cas.**
+2. **Ne lis PAS** directement les discussions/corrections du cas.
+3. **Ne te jette PAS** directement sur le mini DSM-5.
+4. Fais le **relevé sémiologique** — les signes peuvent-ils se **regrouper en syndromes** ?
+5. **Esquisse les grandes lignes psychopathologiques** du cas.
+6. Élabore le **diagnostic différentiel** le plus exhaustif, à l'aide du DSM (points communs / différences des troubles).
+7. **Propose et justifie** ton diagnostic (critères, sous-types, spécifications, prévalence, modèles ; niveau de certitude).
+8. Liste les **éléments manquants** + points de **prise en charge** + pistes pour le prochain entretien.
+9. **En cas de doute seulement** : (a) relis le mini DSM-5, (b) lis les discussions du cas — ce sont des *indications*, PAS une correction-type — (c) auto-corrige-toi, (d) discute sur le forum entre pairs.
+10. **Révise la théorie** : modèles fonctionnels du/des trouble(s), critères, et **traitements** proposables.
+
+> Le regroupement en **syndromes** (étape 4) avant le différentiel est un réflexe clé : on raisonne par faisceaux, pas symptôme par symptôme.
+
+---
+
 ## ✅ Aide-mémoire — Checklist rapide
 
 ```
@@ -233,8 +286,11 @@ Montrer la maîtrise du **contenu théorique du module M17** en liant le cas à 
 □ Évolution précisée (actif/rémission partielle/complète) ?
 □ Éléments manquants listés ?
 □ Prise en charge proposée (TCC/EMDR/médicaments/aménagements) ?
+□ Comorbidité(s) justifiée(s) le cas échéant ?
 □ Concepts théoriques du cours mobilisés (diathèse-stress, modèles spécifiques) ?
-□ 2 pages max, Times 12, .docx ?
+□ Formulations-types du DSM utilisées dans le différentiel ?
+□ 2 pages max, interligne 1.5, Times 12, .docx ?
+□ Fichier nommé EdC_NomDuCas_NomÉtudiant ?
 ```
 
 ---
