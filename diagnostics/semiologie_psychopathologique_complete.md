@@ -200,7 +200,22 @@ La **sémiologie psychopathologique** est la science des **signes** et **symptô
 ### 6.3 Motivation et plaisir
 - **Anhédonie** : perte de la capacité à éprouver du plaisir
 - **Aboulie** : incapacité à décider ou agir, perte de la volonté
+- **Avolition** : diminution de la motivation à initier/maintenir des activités dirigées vers un but
 - **Athymhormie** : perte de l'élan vital et de l'affectivité (Putois — concept clé dépression sévère)
+
+#### Aboulie vs Avolition — le faux ami à ne pas rater
+
+| Critère | **Aboulie** | **Avolition** |
+| --- | --- | --- |
+| Où ça casse | Entre l'intention et l'acte | **Avant** l'intention (aucun but ne se forme) |
+| Le désir | Présent mais inopérant | Absent |
+| Vécu du patient | **Souffrance**, plainte, culpabilité | Indifférence, peu de plainte, voire anosognosie |
+| Tradition | Sémiologie française classique (Ribot, Janet) | DSM / anglo-saxonne |
+| Trouble typique | **Dépression / mélancolie**, sd frontal, catatonie | **Schizophrénie** (symptôme négatif, 5 A) |
+
+- Formule mnémotechnique : aboulie = « **je veux mais je ne peux pas** » / avolition = « **je ne veux rien** »
+- Piège d'examen : schizophrène en phase résiduelle (prostré, incurie, inactif) ≠ dépression. Le critère discriminant n'est pas *l'inaction* mais **le vécu subjectif de l'inaction** (souffrance + tristesse + culpabilité = dépression ; vide + indifférence = avolition)
+- L'**athymhormie** ≈ avolition + émoussement affectif fusionnés (noyaux gris centraux, schizophrénies déficitaires)
 
 ---
 
