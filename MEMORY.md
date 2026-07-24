@@ -56,3 +56,4 @@
 - [[flashcards_dsm5_groupees]] — Flashcards DSM-5 regroupées par chapitre (export Quizlet)
 - [[flashcards_cas_cliniques]] — 32 cas cliniques résumés en 5 catégories
 - [[plan_revision_examen_28_juillet]] — Plan de révision sur 4 semaines pour l'examen d'étude de cas du 28 juillet 2026 (méthodologie Putois, chrono 1h30)
+- [[concepts_theoriques_par_famille]] — Fiche express « 5 min par concept » : le modèle théorique clé (vulnérabilité + maintien) par famille de troubles, articulé sur la diathèse-stress
