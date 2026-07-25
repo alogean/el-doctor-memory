@@ -57,3 +57,4 @@
 - [[flashcards_cas_cliniques]] — 32 cas cliniques résumés en 5 catégories
 - [[plan_revision_examen_28_juillet]] — Plan de révision sur 4 semaines pour l'examen d'étude de cas du 28 juillet 2026 (méthodologie Putois, chrono 1h30)
 - [[concepts_theoriques_par_famille]] — Fiche express « 5 min par concept » : le modèle théorique clé (vulnérabilité + maintien) par famille de troubles, articulé sur la diathèse-stress
+- [[tableau_maitre_psychotiques_bipolaires]] — Grille de tri unique : diagnostic différentiel de tous les troubles psychotiques + bipolaires (3 tables + arbre décisionnel + passerelle psychose/humeur)
