@@ -15,6 +15,7 @@
 - [[dsm5_notes]] — Évolution du DSM (DSM-I → DSM-5-TR), critiques, multiaxial, "3D"
 - [[DSM-5_Diagnostique_Differentiel]] — Diagnostique différentiel exhaustif par trouble (psychotiques, bipolaires, dépressifs, anxieux, sommeil)
 - [[marche_a_suivre_etude_cas]] — Méthodologie complète Putois pour étude de cas (5 étapes + règle d'or + checklist + pièges organiques)
+- [[methode_releve_semiologique_rapide]] — Protocole 3 passes / 12 min pour le relevé sémiologique (balayage codé → grille fixe → rédaction narrative) + adaptation pédiatrique
 - [[semiologie_psychopathologique_complete]] — Référence sémiologique complète : 11 domaines, vocabulaire technique, insight, délires
 
 ## Concepts clés transversaux
@@ -50,6 +51,7 @@
 - [[remontee_comme_un_ressort]] — Insomnie chronique (Jane Berenson, modèle 3P de Spielman) — Activité Bonus 6
 - [[message_radar]] — Bipolaire I avec caractéristiques psychotiques (Alice Davis, lithium, symptômes schneidériens)
 - [[bill]] — Trouble panique + agoraphobie (Bill Ainsworth, attaques nocturnes, modèle de Clark, comportements de sécurité, automédication alcool)
+- [[billy_anxiete_separation_depression]] — Cas pédiatrique 7 ans (refus scolaire, plaintes somatiques, idéation suicidaire) — grille sémiologique remplie + relevé rédigé, exemple d'application de [[methode_releve_semiologique_rapide]]
 
 ## Révisions & flashcards
 
