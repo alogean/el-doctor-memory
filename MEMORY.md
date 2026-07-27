@@ -52,7 +52,7 @@
 - [[message_radar]] — Bipolaire I avec caractéristiques psychotiques (Alice Davis, lithium, symptômes schneidériens)
 - [[bill]] — Trouble panique + agoraphobie (Bill Ainsworth, attaques nocturnes, modèle de Clark, comportements de sécurité, automédication alcool)
 - [[billy_anxiete_separation_depression]] — Cas pédiatrique 7 ans (refus scolaire, plaintes somatiques, idéation suicidaire) — grille sémiologique remplie + relevé rédigé, exemple d'application de [[methode_releve_semiologique_rapide]]
-- [[richard_bipolaire1_manie_catatonie]] — Bipolaire I, manie sévère avec psychose congruente + catatonie (Richard Gramm, 24 ans, « communication directe avec Dieu ») — résolu chronométré le 27/07, corrigé 10/20, erreurs listées
+- [[richard_bipolaire1_manie_catatonie]] — Bipolaire I, manie sévère avec psychose congruente + catatonie (Richard Gramm, 24 ans, « communication directe avec Dieu ») — résolu chronométré le 27/07, corrigé 13/20, erreurs listées + copie modèle
 - [[des_comprimes_pour_la_toux]] — Dépendance aux opiacés (codéine), critères de dépendance vs abus, priorité diagnostique
 - [[des_voix_menacantes]] — Trouble psychotique induit par l'alcool avec hallucinations vs Delirium du sevrage (diagnostic différentiel par l'attention)
 - [[twisted_sisters]] — Polytoxicomanie adolescente (intoxication cocaïne, dépendance à plusieurs substances) + Personnalité antisociale provisoire, dynamique familiale

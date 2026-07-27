@@ -43,3 +43,20 @@ Comme le patient se demandait si une psychothérapie pourrait éclairer son prob
 4. **Composante familiale suggérée** (père, grand-père paternel) sans que ce soit un critère diagnostique formel
 5. **Échec thérapeutique double** : ni le traitement pharmacologique stimulant (céphalées, sans bénéfice net) ni 2 ans de psychanalyse n'ont modifié l'architecture du sommeil → illustre les limites thérapeutiques de ce trouble
 6. Distinction avec le cas « Nourritures d'esprit » (même plainte d'hypersomnie) : ici, **aucune cause organique retrouvée** — à l'opposé de l'apnée du sommeil sévère de M. Grim
+
+---
+
+## Copie d'Antoine (27/07/2026, veille d'examen) — corrigée par El Doctor : 12/20
+
+**Diagnostic proposé par Antoine : F51.11 Hypersomnolence → correct** (équivalent DSM-5 de l'hypersomnie primaire du corrigé DSM-IV-TR). Structure Putois globalement respectée, exclusion organique/substances en premier, candidat gardé pour la fin, antécédents familiaux repérés.
+
+### Erreurs à ne pas reproduire à l'examen
+
+1. **Confusion TILE (MSLT) / polysomnographie nocturne** — erreur majeure. Les 5 enregistrements de siestes = test itératif de latence d'endormissement diurne. La latence moyenne de 11 min est NORMALE et c'est CET argument qui exclut la narcolepsie (qui exige ≤ 8 min + ≥ 2 endormissements en sommeil paradoxal), pas « le polygraphe montre un sommeil normal ».
+2. **Spécificateurs inversés** : « Sévérité : aigu ». Aigu/subaigu/persistant = ÉVOLUTION ; léger/moyen/grave = SÉVÉRITÉ. Ici : **persistant** (34 ans > 3 mois) + **grave** (siestes 5-7 j/semaine).
+3. **Données inventées** : « analyse toxicologique » (jamais faite, consommation auto-rapportée) et symptômes cognitifs (concentration/attention) non décrits dans le cas.
+4. **Motif de consultation « manquant »** alors qu'il est dans la première phrase (somnolence excessive, adressé au spécialiste du sommeil par le médecin traitant).
+5. **Dépression absente du différentiel** : l'hypersomnie est un symptôme classique de dépression (atypique) — le corrigé officiel exclut nommément le trouble dépressif majeur. Formulation attendue : « n'est pas mieux expliqué par... ».
+6. **Section théorique vide** : diathèse familiale (père + grand-père) = pont en or vers le modèle diathèse-stress ; modèle 3D/4D (détresse et dysfonction modérées, patient très adapté, bon insight).
+7. **Prise en charge maigre** : Ritaline seule. Attendu : modafinil en première intention, siestes planifiées/hygiène du sommeil, psychoéducation, prescription = avis médical/psychiatrique. Le suivi réel montre l'échec du stimulant (céphalées) et de 2 ans de psychanalyse.
+8. **Forme** : orthographe très négligée (« poux » pour pouls, « somnolescence », « Avans », « pouvont »...), critères listés à puces au lieu du narratif.
