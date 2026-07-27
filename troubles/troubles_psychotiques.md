@@ -198,8 +198,16 @@ Perceptions sensorielles **sans stimulation externe réelle**.
 - Les substances qui augmentent la dopamine (amphétamines) peuvent provoquer des symptômes psychotiques
 - **Striatum** : région cérébrale clé dans la voie dopaminergique
 
+### Version raffinée — deux voies, deux dérèglements opposés
+| Voie | Région | Dérèglement | Symptômes produits |
+|---|---|---|---|
+| **Mésolimbique** | Système limbique (noyau accumbens) | **Hyper**DA | **Positifs** : délires, hallucinations (excès de saillance attribuée aux stimuli) |
+| **Mésocorticale** | Cortex préfrontal | **Hypo**DA | **Négatifs** : avolition, émoussement affectif (le préfrontal a besoin d'un niveau optimal de DA pour motivation/initiation) |
+
+**Implication clinique clé** : les antipsychotiques bloquent D2 **dans les deux voies simultanément**. Sur la mésolimbique (déjà en excès), le blocage corrige → efficace sur le positif. Sur la mésocorticale (déjà en déficit), le même blocage **aggrave** l'hypoDA → peut empirer ou induire des symptômes négatifs. Explique pourquoi les antipsychotiques classiques sont quasi inefficaces (voire délétères) sur le négatif, et pourquoi les 2e génération (D2 + 5-HT2) font un peu mieux : le blocage sérotoninergique facilite indirectement la libération de DA préfrontale.
+
 ### Limites de l'hypothèse dopaminergique
-- N'explique pas les symptômes négatifs
+- La version simple (voie unique) n'explique pas les symptômes négatifs — la version à deux voies (ci-dessus) le fait
 - D'autres neurotransmetteurs sont impliqués (glutamate, sérotonine)
 
 ---
@@ -284,7 +292,7 @@ Surtout efficaces sur les **symptômes positifs** (blocage des récepteurs **D2*
 5. **Trouble schizophréniforme** = schizophrénie mais 1-6 mois
 6. **Trouble schizo-affectif** = schizophrénie + épisode thymique simultané
 7. **Jumelles Genain** : même génome, sévérités différentes → gènes + environnement
-8. **Hypothèse dopaminergique** : excès dopamine → symptômes positifs ; antipsychotiques bloquent D2
+8. **Hypothèse dopaminergique** (version à deux voies) : hyperDA **mésolimbique** → symptômes positifs ; hypoDA **mésocorticale** (préfrontal) → symptômes négatifs ; antipsychotiques bloquent D2 dans les deux voies → efficaces sur le positif mais peuvent aggraver le négatif
 9. **Modèle de Frith** : déficit de métareprésentation
 10. **Catatonie** = diagnostic indépendant dans le DSM-5
 11. Schizophrénie ≠ TDI (trouble dissociatif de l'identité)
