@@ -48,8 +48,9 @@ La **sémiologie psychopathologique** est la science des **signes** et **symptô
 - **Bradykinésie** : lenteur spécifique des mouvements
 - **Apragmatisme** : perte d'initiative, incapacité à entreprendre des actions planifiées
 - **Stupeur** : suspension quasi-complète de l'activité motrice
-- **Catalepsie** : maintien passif des postures imposées
+- **Catalepsie** : maintien passif des postures imposées (tonus **augmenté**/maintenu) — signe isolé, pas un diagnostic en soi
 - **Flexibilité cireuse** : variante de catalepsie (catatonie)
+- **Cataplexie** : perte **soudaine** du tonus musculaire (partielle ou totale), déclenchée par une émotion forte (rire, surprise) — conscience préservée ; symptôme neurologique caractéristique de la **narcolepsie**, à ne pas confondre avec la catalepsie (mécanisme inverse : perte de tonus vs maintien de tonus)
 - **Négativisme** : opposition ou résistance (active ou passive)
 - **Parakinésies** : mouvements anormaux, souvent stéréotypés
 - **Tics** : mouvements involontaires rapides et répétés
