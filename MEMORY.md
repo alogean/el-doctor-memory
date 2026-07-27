@@ -58,6 +58,7 @@
 - [[flashcards_dsm5_groupees]] — Flashcards DSM-5 regroupées par chapitre (export Quizlet)
 - [[flashcards_cas_cliniques]] — 32 cas cliniques résumés en 5 catégories
 - [[plan_revision_examen_28_juillet]] — Plan de révision sur 4 semaines pour l'examen d'étude de cas du 28 juillet 2026 (méthodologie Putois, chrono 1h30)
+- [[strategie_examen_90min]] — Stratégie chrono jour J : 3 phases (20/60/10), budget par bloc, points de contrôle T+40/T+70, règles de sacrifice, plan de sauvetage
 - [[concepts_theoriques_par_famille]] — Fiche express « 5 min par concept » : le modèle théorique clé (vulnérabilité + maintien) par famille de troubles, articulé sur la diathèse-stress
 - [[tableau_maitre_psychotiques_bipolaires]] — Grille de tri unique : diagnostic différentiel de tous les troubles psychotiques + bipolaires (3 tables + arbre décisionnel + passerelle psychose/humeur)
 - [[tableaux_differentiels]] — Dossier `revisions/tableaux_differentiels/` : 13 tableaux différentiels transposés (1 par famille), format identique, PDF imprimables dans `output/tableaux_differentiels/` (anxieux, TOC, trauma, dépressifs, bipolaires, psychotiques, personnalité A/B/C, substances, sommeil, somatiques, dissociatifs)
