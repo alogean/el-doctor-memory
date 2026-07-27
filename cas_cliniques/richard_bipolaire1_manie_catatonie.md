@@ -7,7 +7,8 @@ date_update: 2026-07-27
 
 # Cas Richard Gramm — 24 ans
 
-> Résolu par Antoine le 2026-07-27 (veille d'examen), corrigé par El Doctor. **Note : 10/20.**
+> Résolu par Antoine le 2026-07-27 (veille d'examen), corrigé par El Doctor.
+> **Note : 13/20** (révisée — la première correction à 10/20 reposait sur une capture d'écran tronquée ; le fichier complet `output/ma_copie.txt` contenait bien les blocs 3-4-5).
 
 ---
 
@@ -25,6 +26,7 @@ Homme afro-américain de 24 ans, amené par ses amis : **mutisme + rigidité** s
 **Trouble bipolaire de type I, épisode actuel maniaque, sévère, avec caractéristiques psychotiques congruentes à l'humeur (thème mystique/mégalomaniaque), avec catatonie** (F31.2). Confiance ~85-90 %. Épisode actif.
 
 Arguments clés :
+
 - Épisode maniaque : énergie ↑, **réduction du besoin de sommeil** (≠ insomnie : pas de fatigue), hypersexualité, activité orientée vers un but, hospitalisation → manie (pas hypomanie) → exclut bipolaire II et cyclothymie
 - ATCD d'épisode dépressif caractérisé (~3 mois) + épisode maniaque antérieur probable
 - **Retour complet au fonctionnement prémorbide entre les épisodes** → contre schizophrénie/schizophréniforme
@@ -38,10 +40,22 @@ Arguments clés :
 
 ## Erreurs d'Antoine à ne pas refaire (veille d'examen)
 
-1. **Blocs 3-4-5 absents** : différentiel conclu par « pencher pour » — jamais de diagnostic formellement posé (pas de code F, pas de spécificateurs, ni confiance/sévérité/évolution), pas d'éléments manquants, pas de PEC → ~40 % des points perdus
-2. **Critère schizoaffectif inversé** : a exclu le schizoaffectif « car pas de phase thymique concomitante à l'épisode psychotique » — c'est l'exact contraire (l'exclusion vient de l'ABSENCE de psychose hors épisode thymique)
-3. **Catatonie classée « symptôme négatif »** — c'est un syndrome psychomoteur, spécificateur
-4. Relevé en **liste à puces** (Putois exige la forme narrative)
-5. Symptômes maniaques rangés au plan psychotique ; mutisme rangé au plan cognitif (c'est du langage/psychomoteur)
-6. Trouble délirant « exclu car durée < 1 an » — le critère est ≥ 1 mois, l'exclusion vient des hallucinations prominentes + du contexte thymique
-7. Prémorbide et rémission interépisodique **non exploités** — c'était l'argument massue contre le spectre schizophrénique
+1. **Critère schizoaffectif inversé** : a exclu le schizoaffectif « car pas de phase thymique concomitante à l'épisode psychotique » — c'est l'exact contraire (l'exclusion vient de l'ABSENCE de psychose hors épisode thymique)
+2. **Catatonie classée « symptôme négatif »** — c'est un syndrome psychomoteur, spécificateur
+3. **Congruence inversée** : a codé « caractéristiques psychotiques NON congruentes » — le délire mystique/mégalomaniaque est CONGRUENT avec l'humeur maniaque (bizarre ≠ non congruent)
+4. **Code F31.13 erroné** : F31.13 = manie sévère SANS psychose ; avec caractéristiques psychotiques → F31.2 (le code contredisait son propre spécificateur)
+5. **Évolution absente** du trio confiance/sévérité/évolution (« épisode actuellement actif » manquait)
+6. Éléments manquants réduits à 1 item (oubli des **antécédents familiaux** alors que la théorie invoquait la génétique) ; PEC sans psychoéducation/observance malgré la fugue contre avis médical
+7. Relevé en **liste à puces** (Putois exige la forme narrative)
+8. Symptômes maniaques rangés au plan psychotique ; mutisme rangé au plan cognitif (c'est du langage/psychomoteur) ; « insomnie complète » au lieu de **réduction du besoin de sommeil**
+9. Trouble délirant « exclu car durée < 1 an » — le critère est ≥ 1 mois, l'exclusion vient des hallucinations prominentes + du contexte thymique
+10. Prémorbide et rémission interépisodique **non exploités** — c'était l'argument massue contre le spectre schizophrénique
+
+### Points forts de la copie (à refaire)
+
+- Structure complète 0→5, bipolaire II + cyclothymie exclus avec les bons arguments, candidat gardé pour la fin
+- Bloc théorique solide : kindling (effet d'emballement), métacognition/théorie de l'esprit (Frith) pour les hallucinations, diathèse-stress génétique
+
+### Leçon méta (correction du 27/07)
+
+La 1re correction (10/20) reposait sur une **capture d'écran tronquée** — les blocs 3-4-5 existaient dans `output/ma_copie.txt`. Antoine avait raison de contester. Morale d'examen : une copie complète peut être perdue par un rendu partiel — vérifier ce qui est réellement transmis/rendu.
