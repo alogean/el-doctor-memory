@@ -50,6 +50,9 @@
 - [[remontee_comme_un_ressort]] — Insomnie chronique (Jane Berenson, modèle 3P de Spielman) — Activité Bonus 6
 - [[message_radar]] — Bipolaire I avec caractéristiques psychotiques (Alice Davis, lithium, symptômes schneidériens)
 - [[bill]] — Trouble panique + agoraphobie (Bill Ainsworth, attaques nocturnes, modèle de Clark, comportements de sécurité, automédication alcool)
+- [[des_comprimes_pour_la_toux]] — Dépendance aux opiacés (codéine), critères de dépendance vs abus, priorité diagnostique
+- [[des_voix_menacantes]] — Trouble psychotique induit par l'alcool avec hallucinations vs Delirium du sevrage (diagnostic différentiel par l'attention)
+- [[twisted_sisters]] — Polytoxicomanie adolescente (intoxication cocaïne, dépendance à plusieurs substances) + Personnalité antisociale provisoire, dynamique familiale
 
 ## Révisions & flashcards
 
