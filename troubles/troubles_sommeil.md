@@ -71,9 +71,9 @@ Entraînement à la mesure psychométrique :
 ## 5. Approfondissement 4 : Études de cas (corrigées)
 
 Trois études de cas auto-correctives (indications sur le diagnostic, pas des corrections exemplaires) :
-1. **L'endormi**
-2. **Nourritures d'esprit**
-3. **Travail posté**
+1. **L'endormi** → transcrit dans [[lendormi]] — Hypersomnie primaire
+2. **Nourritures d'esprit** → transcrit dans [[nourritures_esprit]] — Trouble du sommeil lié à la respiration (apnée)
+3. **Travail posté** → transcrit dans [[travail_poste]] — Trouble du sommeil lié au rythme circadien
 
 ---
 
