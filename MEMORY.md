@@ -56,7 +56,7 @@
 - [[des_comprimes_pour_la_toux]] — Dépendance aux opiacés (codéine), critères de dépendance vs abus, priorité diagnostique
 - [[des_voix_menacantes]] — Trouble psychotique induit par l'alcool avec hallucinations vs Delirium du sevrage (diagnostic différentiel par l'attention)
 - [[twisted_sisters]] — Polytoxicomanie adolescente (intoxication cocaïne, dépendance à plusieurs substances) + Personnalité antisociale provisoire, dynamique familiale
-- [[lendormi]] — Hypersomnie primaire (diagnostic d'exclusion, échec stimulant + 2 ans de psychanalyse)
+- [[lendormi]] — Hypersomnie primaire / hypersomnolence F51.11 (diagnostic d'exclusion, échec stimulant + 2 ans de psychanalyse) — copie d'Antoine corrigée 12/20 le 27/07 (piège TILE/polysomnographie, spécificateurs persistant + grave)
 - [[nourritures_esprit]] — Trouble du sommeil lié à la respiration (apnée sévère, M. Grim, cercle vicieux obésité/apnée, succès PPC/CPAP)
 - [[travail_poste]] — Trouble du sommeil lié au rythme circadien, type travail posté (décalage horloge biologique/horaires imposés)
 
