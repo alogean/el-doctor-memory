@@ -29,6 +29,7 @@
 - [[validation_emotionnelle]] — Validation émotionnelle (Linehan) & environnement invalidant — facteur de vulnérabilité transversal
 - [[modele_3P_spielman]] — Modèle 3P (Prédisposants / Précipitants / Perpétuants) de l'insomnie chronique — base de la TCC-I
 - [[mnemotechnique_plans_semiologiques]] — Histoire mentale "La Maison à Huit Portes" pour retenir l'ordre des 8 plans du relevé sémiologique
+- [[mnemotechnique_villa_troubles_personnalite]] — Palais mental "La Villa des Dix Locataires" : 3 niveaux = 3 clusters (À la cave / Bel étage / Combles), 10 locataires = 10 TP + 3 pièges différentiels
 
 ## Familles de troubles
 
