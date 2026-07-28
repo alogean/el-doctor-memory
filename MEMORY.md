@@ -42,6 +42,7 @@
 - [[troubles_substances]] — Trouble de l'usage (continuum), 10 classes, intoxication/sevrage, traitements
 - [[troubles_dissociatifs]] — Amnésie dissociative, TDI, dépersonnalisation/déréalisation
 - [[troubles_personnalite]] — 10 TP (Groupes A/B/C), critères, causes, traitements (Barlow ch.12) + TCD Linehan + Big Five
+- [[troubles_disruptifs_conduites]] — Chapitre disruptifs/contrôle des impulsions : trouble des conduites (A.D.F.V.), TOP, explosif intermittent + trajectoire TOP → conduites → personnalité antisociale
 
 ## Cas cliniques étudiés
 
