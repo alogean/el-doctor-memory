@@ -38,6 +38,42 @@ En plus de ses problèmes liés à la drogue, ce jeune homme fait preuve d'un co
 
 ---
 
+## Relevé sémiologique rédigé (El Doctor, 2026-07-28)
+
+> Application de [[methode_releve_semiologique_rapide]]. Difficulté propre au cas : **deux temporalités superposées** — un tableau aigu d'intoxication et un fond comportemental durable. Chaque signe doit être daté par rapport à la prise.
+
+### Grille (passe 2)
+
+| Plan | Verbatim | Terme sémiologique |
+|---|---|---|
+| **S** Somatique | respiration irrégulière et rapide, pouls accéléré, pupilles dilatées | **Tachypnée irrégulière**, **tachycardie**, **mydriase** → syndrome **sympathomimétique** (adrénergique) |
+| **X** Substances | cocaïne massive le soir même ; début alcool + cannabis à 13 ans ; à 17 ans mélanges alcool/cannabis/amphétamines/cocaïne sans prédominance, puis préférence cocaïne ; « je peux boire beaucoup sans que ça me fasse quoi que ce soit », pack de bière, « club d'André le Géant » ; vols pour financer ; consommation pendant les courses de voitures ; absentéisme ; « je vois pas de foutue raison d'arrêter » ; part chercher une cigarette | **Polyconsommation** évoluant depuis 6 ans avec **escalade** ; **tolérance** revendiquée ; **temps considérable** consacré à l'obtention ; **poursuite malgré danger physique et conséquences sociales/légales** ; **abandon d'activités majeures** ; **absence de désir d'arrêt** ; **tabagisme** associé |
+| **T** Thymique | agité, ergoteur, gesticule et chante fort ; réponse agressive ; s'en vante presque | **Exaltation de l'humeur** avec **irritabilité** et **hétéro-agressivité verbale**, **contemporaines de l'intoxication** ; pas d'humeur dépressive ni d'anhédonie rapportées |
+| **H** Hypnologique | « faire la fête toute la nuit » | **Inversion du rythme veille-sommeil** ; pas de plainte de sommeil documentée |
+| **A** Anxieux | rien | **Négatif** |
+| **P** Psychotique | rien | **Négatif** — ni hallucination, ni idée délirante, ni désorganisation, malgré une intoxication cocaïnique (négatif pertinent) |
+| **R** Trauma | pas d'événement de type A ; divorce ~15 ans, absence paternelle | Pas de critère A ; **carence d'encadrement** et environnement familial alcoolisé = facteurs de vulnérabilité |
+| **C** Cognitif | ne tient pas en place, chante, gesticule ; parle sans réticence à 24 h | **Agitation psychomotrice** avec **tachypsychie** ; **vigilance conservée, pas de confusion ni de désorientation** (≠ delirium) ; **altération du jugement et de l'anticipation** ; aucune évaluation attentionnelle/mnésique documentée |
+| **Conduites sociales** | 2 arrestations vol à l'étalage + 1 conduite sous emprise ; vols d'autoradios et à sa mère ; emprunts non remboursés ; mensonges élaborés (fausse scolarité, faux basketteur) ; « Robin des Bois » ; jeu du dragster ; rejet de toute autorité ; pairs déviants plus âgés | **Actes délictueux répétés**, **non-conformité aux normes**, **duperie répétée**, **irresponsabilité persistante**, **absence de remords** avec **rationalisation**, **impulsivité** et **recherche de sensations** avec prise de risque vital |
+| **Insight** | « Évidemment que je peux ! Aucun problème » ; quitte l'entretien avant toute proposition de soin | **Anosognosie / déni total**, **externalisation**, **égosyntonie** — facteur pronostique majeur |
+| **D** Développemental | 19 ans ; consommations dès 13 ans ; notes faibles, redoublements, abandon du secondaire ; divorce parental ~15 ans | Trajectoire de **désinsertion scolaire précoce**, début des consommations à l'**adolescence** |
+
+### Fiabilité des sources (à signaler dans la copie)
+
+Hétéroanamnèse maternelle **peu fiable** : mère groggy et confuse au téléphone, d'allure débraillée et sentant l'alcool à son arrivée, discours décousu, sur la défensive quant à sa propre consommation, et méconnaissant totalement la réalité scolaire de son fils (qu'elle croit bon élève et basketteur). Auto-anamnèse du patient teintée de **vantardise**. Les données sont donc à pondérer.
+
+### Retentissement (3D + 4D)
+
+Dysfonction scolaire (abandon sans diplôme), légale (3 arrestations), sociale et familiale (vols intrafamiliaux, conflit). Déviance et inflexibilité manifestes. **Particularité : la détresse est absente chez le patient** — elle est portée par l'entourage (ami inquiet, mère éperdue). Tableau **égosyntonique**.
+
+### Regroupement en syndromes
+
+1. **Syndrome d'intoxication sympathomimétique aigu** (mydriase, tachycardie, tachypnée, agitation, exaltation)
+2. **Syndrome de dépendance / perte de contrôle** installé depuis l'adolescence, polyconsommation avec escalade
+3. **Syndrome comportemental antisocial** indépendant des périodes d'intoxication (mensonges, délits, irresponsabilité, absence de remords)
+
+---
+
 ## Points clés à retenir
 
 1. **Intoxication à la cocaïne** (tableau aigu du soir) ≠ **Dépendance à la cocaïne** (schéma installé) ≠ **Dépendance à plusieurs substances** (le fond polytoxicomaniaque depuis l'adolescence) — trois diagnostics distincts et cumulables
