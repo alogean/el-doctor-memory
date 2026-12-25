@@ -11,6 +11,17 @@
 - **AMPD (section III)** : le modèle alternatif distingue le retentissement sur le fonctionnement de la personnalité (critère A) des traits pathologiques (critère B). Le PID-5 est un instrument de mesure de ces traits, et non le modèle lui-même : 25 facettes, cinq domaines (affectivité négative, détachement, antagonisme, désinhibition et psychoticisme). Un profil de traits ne suffit pas à établir un trouble ; le psychoticisme n'est pas un diagnostic de psychose. Voir [Krueger et al. (2012)](https://doi.org/10.1017/S0033291711002674) et les [instruments APA](https://www.psychiatry.org/psychiatrists/practice/dsm/educational-resources/dsm-5-assessment-measures/).
 - **HiTOP** : construit une taxonomie quantitative et hiérarchique de la psychopathologie en s'appuyant sur les covariations entre manifestations cliniques. Il ne se limite pas à la personnalité. Un manuel dimensionnel n'est donc pas nécessairement une taxonomie HiTOP ; une structure statistique ne prouve pas un mécanisme causal. Voir [Kotov et al. (2017)](https://doi.org/10.1037/abn0000258).
 
+### Facteur p : variance commune, mesure et prédiction
+
+Le facteur général de psychopathologie (p) est une variable latente estimée à partir de la covariation entre manifestations. Sa signification dépend des manifestations mesurées, de l'échantillon et du modèle retenu. Il n'est ni un diagnostic, ni un mécanisme causal démontré, ni l'équivalent du critère A de l'AMPD.
+
+Deux résultats illustrent l'importance des informateurs :
+
+- [Watts et al. (2022)](https://doi.org/10.1177/21677026211055170) : dans trois échantillons de jeunes, la prise en compte de plusieurs informateurs réduit le soutien empirique à un facteur général par rapport aux modèles fondés sur un seul informateur, sans le faire disparaître.
+- [Frith et al. (2026)](https://doi.org/10.1111/jcpp.70294) : à partir du SDQ renseigné par adolescents, parents et enseignants (8 575 adolescents britanniques de 11 à 16 ans), un modèle distinguant composante commune, composantes propres aux informateurs et dimensions spécifiques s'ajuste mieux que les autres modèles comparés. La composante commune est associée à des diagnostics internalisés et externalisés trois ans plus tard ; certaines composantes propres aux informateurs ont aussi une valeur prédictive.
+
+Des observations différentes à la maison et à l'école peuvent refléter des comportements réellement liés au contexte ou des différences de jugement. Ces études ne départagent pas à elles seules ces explications. L'amélioration de l'ajustement statistique et la prédiction de résultats ultérieurs ne démontrent pas une étiologie unique. Ces résultats chez les jeunes ne valident pas un dépistage individuel de la schizophrénie ou des troubles de la personnalité.
+
 ### Veille DSM-5-TR — état au 24 décembre 2026 : proposition, non adoptée
 
 L'APA a ouvert une consultation du 1er décembre 2026 au 15 janvier 2027 sur une version remaniée de l'AMPD. Si elle était adoptée, celle-ci remplacerait les dix catégories autonomes de troubles de la personnalité en section II par une formulation associant le niveau de difficultés de fonctionnement et les traits cliniquement pertinents. Le projet prévoit six domaines (dont la compulsivité en plus des cinq habituels), des facettes facultatives et dix profils de traits optionnels qui rappellent les catégories historiques. Il remanie également l'échelle de fonctionnement ; ne pas transposer directement son libellé de sévérité au modèle actuel.
