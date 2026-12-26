@@ -11,6 +11,14 @@
 - **AMPD (section III)** : le modèle alternatif distingue le retentissement sur le fonctionnement de la personnalité (critère A) des traits pathologiques (critère B). Le PID-5 est un instrument de mesure de ces traits, et non le modèle lui-même : 25 facettes, cinq domaines (affectivité négative, détachement, antagonisme, désinhibition et psychoticisme). Un profil de traits ne suffit pas à établir un trouble ; le psychoticisme n'est pas un diagnostic de psychose. Voir [Krueger et al. (2012)](https://doi.org/10.1017/S0033291711002674) et les [instruments APA](https://www.psychiatry.org/psychiatrists/practice/dsm/educational-resources/dsm-5-assessment-measures/).
 - **HiTOP** : construit une taxonomie quantitative et hiérarchique de la psychopathologie en s'appuyant sur les covariations entre manifestations cliniques. Il ne se limite pas à la personnalité. Un manuel dimensionnel n'est donc pas nécessairement une taxonomie HiTOP ; une structure statistique ne prouve pas un mécanisme causal. Voir [Kotov et al. (2017)](https://doi.org/10.1037/abn0000258).
 
+### Psychose : validité prédictive incrémentale des dimensions
+
+[Martin et al. (2021)](https://doi.org/10.1093/schbul/sbab043) ont étudié une cohorte de premières hospitalisations pour psychose (316 personnes revues à vingt ans). Les prédicteurs à six mois combinaient cinq groupes diagnostiques DSM-IV et cinq dimensions dérivées de HiTOP : distorsion de la réalité, désorganisation, faible expressivité, avolition et fonctionnement global. La dernière mesure concerne le fonctionnement, pas un symptôme supplémentaire ni le critère A de l'AMPD.
+
+Exemple (tableau 3, résultat cognitif à vingt ans) : catégories seules R² = .17 ; dimensions seules R² = .15 ; ajout des dimensions aux catégories ΔR² = .07. Une variable ou un bloc moins prédictif isolément peut donc compléter un autre bloc. Les catégories et les dimensions apportent ici une information partiellement distincte.
+
+Ce résultat porte sur l'ajustement des modèles dans une cohorte de psychose, avec attrition et effectifs variables selon les mesures. Il ne compare pas intégralement le DSM-5-TR à HiTOP, ne démontre pas de mécanisme causal et ne prouve pas une amélioration des soins. Vérifier le gain hors échantillon et distinguer la contribution des symptômes de celle du fonctionnement initial.
+
 ### Facteur p : variance commune, mesure et prédiction
 
 Le facteur général de psychopathologie (p) est une variable latente estimée à partir de la covariation entre manifestations. Sa signification dépend des manifestations mesurées, de l'échantillon et du modèle retenu. Il n'est ni un diagnostic, ni un mécanisme causal démontré, ni l'équivalent du critère A de l'AMPD.
